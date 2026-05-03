@@ -1,0 +1,111 @@
+LOSS_TYPE,LINE_OF_BUSINESS,TOTAL_CLAIMS,TOTAL_CLAIM_AMOUNT,AVG_CLAIM_AMOUNT,MAX_CLAIM_AMOUNT
+Natural Disaster,Allied Lines,446,70558669.69,158203.3,25708929.0
+Collision,Medical Malpractice,459,63387956.55,138100.12,25266580.0
+Liability,Homeowners,478,57426785.83,120139.72,11078099.0
+Water Damage,Farmowners,454,52834030.05,116374.52,21303047.0
+Fire,Inland Marine,451,52049865.09,115409.9,7954027.0
+Medical,Private Passenger Auto,453,51108740.78,112822.83,6887590.0
+Medical,Medical Malpractice,441,47664382.79,108082.5,6064397.0
+Water Damage,Commercial Auto,431,47271327.21,109678.25,5219120.0
+Collision,Private Passenger Auto,461,46517627.53,100905.92,7310045.0
+Natural Disaster,General Liability,446,46426295.0,104094.83,6069831.0
+Theft/Burglary,Homeowners,480,45344327.62,94467.35,6017126.0
+Vandalism,Medical Malpractice,474,45142982.44,95238.36,8739943.0
+Water Damage,Medical Malpractice,436,44899480.89,102980.46,11394919.0
+Liability,Commercial Auto,466,44880657.46,96310.42,7295007.0
+Structural Damage,Allied Lines,458,44251134.47,96618.2,6181524.0
+Fire,Private Passenger Auto,454,44218019.45,97396.52,17133888.0
+Vandalism,General Liability,456,43890870.03,96251.91,3902582.0
+Vandalism,Allied Lines,443,42366418.88,95635.26,5211537.0
+Wind/Hail,Inland Marine,471,42234955.45,89670.82,12178868.0
+Collision,Workers Compensation,485,41602788.51,85778.95,4715269.0
+Fire,Commercial Multi-Peril,458,41092390.34,89721.38,8808699.0
+Wind/Hail,Private Passenger Auto,459,40959114.7,89235.54,12097107.0
+Fire,Workers Compensation,445,40940447.9,92001.01,8910348.0
+Water Damage,Inland Marine,461,40861842.0,88637.4,4596992.0
+Liability,Medical Malpractice,436,40803915.07,93586.96,10562018.0
+Natural Disaster,Private Passenger Auto,469,40748697.01,86884.22,9420439.0
+Theft/Burglary,Workers Compensation,460,40717280.97,88515.83,12505969.0
+Vandalism,Fire,479,40324645.99,84185.06,6239157.0
+Natural Disaster,Homeowners,455,40298635.73,88568.43,4970905.0
+Liability,Fire,441,39891902.86,90457.83,13890127.0
+Vandalism,Commercial Multi-Peril,413,39747865.33,96241.8,7466606.0
+Liability,Inland Marine,486,39508139.27,81292.47,8748989.0
+Theft/Burglary,Commercial Auto,478,38691425.17,80944.4,5848964.0
+Fire,General Liability,432,38596798.94,89344.44,12322269.0
+Water Damage,Private Passenger Auto,479,38242142.97,79837.46,3801179.0
+Liability,Workers Compensation,463,38078198.18,82242.33,4383851.0
+Natural Disaster,Medical Malpractice,483,37662472.45,77976.13,5232736.0
+Water Damage,Allied Lines,473,37154752.69,78551.27,5170120.0
+Fire,Farmowners,444,36950705.96,83222.31,7079656.0
+Vandalism,Private Passenger Auto,447,36900857.93,82552.25,5224582.0
+Theft/Burglary,General Liability,447,36157172.22,80888.53,3816787.0
+Wind/Hail,Fire,464,36007427.69,77602.21,9142237.0
+Medical,General Liability,445,35955886.99,80799.75,3277835.0
+Wind/Hail,Commercial Auto,463,35805742.2,77334.22,3817586.0
+Natural Disaster,Workers Compensation,470,35790542.24,76150.09,4523475.0
+Medical,Homeowners,440,35449532.51,80567.12,10919033.0
+Fire,Fire,474,35408221.71,74700.89,6128905.0
+Structural Damage,Workers Compensation,471,35377541.0,75111.55,5706209.0
+Structural Damage,Commercial Auto,465,35271529.88,75852.75,3086042.0
+Liability,Commercial Multi-Peril,428,35223537.69,82297.99,4949758.0
+Collision,General Liability,451,35220676.85,78094.63,2562420.0
+Collision,Commercial Multi-Peril,457,35016086.9,76621.63,4091397.0
+Structural Damage,General Liability,447,34896851.66,78069.02,10359034.0
+Structural Damage,Homeowners,456,34207748.35,75016.99,3323299.0
+Medical,Inland Marine,390,34181990.87,87646.13,3504787.0
+Medical,Workers Compensation,427,34080983.44,79814.95,1949896.0
+Collision,Farmowners,448,33940216.46,75759.41,5442865.0
+Natural Disaster,Commercial Auto,455,33901502.46,74508.8,5498078.0
+Vandalism,Farmowners,437,33627961.46,76951.86,3949913.0
+Wind/Hail,Medical Malpractice,474,33598172.98,70882.22,3881762.0
+Theft/Burglary,Inland Marine,485,33373886.62,68812.14,2767110.0
+Structural Damage,Fire,496,33058582.08,66650.37,6613297.0
+Wind/Hail,Homeowners,473,32926239.66,69611.5,6270087.0
+Wind/Hail,Workers Compensation,488,32795751.22,67204.41,2403224.0
+Natural Disaster,Farmowners,445,32740201.68,73573.49,3296303.0
+Fire,Homeowners,441,32718435.57,74191.46,4766120.0
+Theft/Burglary,Commercial Multi-Peril,439,32712665.18,74516.32,7639955.0
+Theft/Burglary,Fire,465,32522579.44,69941.03,2544208.0
+Structural Damage,Inland Marine,491,32479454.71,66149.6,2079723.0
+Theft/Burglary,Private Passenger Auto,435,32013918.9,73595.22,4109612.0
+Collision,Fire,439,31920360.68,72711.53,7165641.0
+Liability,Private Passenger Auto,465,31770945.02,68324.61,5788260.0
+Fire,Allied Lines,463,31728928.1,68529.0,8631415.0
+Vandalism,Homeowners,459,31659128.69,68974.14,3779217.0
+Collision,Homeowners,427,31629268.9,74073.23,2168743.0
+Vandalism,Inland Marine,458,31456979.99,68683.36,3071839.0
+Natural Disaster,Inland Marine,410,31283216.98,76300.53,5214575.0
+Medical,Allied Lines,458,31178488.61,68075.3,4165297.0
+Medical,Commercial Auto,457,30913964.74,67645.44,6836812.0
+Structural Damage,Commercial Multi-Peril,441,30823785.41,69895.21,3755062.0
+Water Damage,Workers Compensation,455,29621485.42,65102.17,2230470.0
+Collision,Inland Marine,492,29572683.83,60107.08,4864932.0
+Vandalism,Workers Compensation,450,29363675.31,65252.61,5817323.0
+Collision,Allied Lines,494,29224276.5,59158.45,3638811.0
+Theft/Burglary,Farmowners,452,29028132.05,64221.53,2506960.0
+Fire,Medical Malpractice,408,28876068.15,70774.68,2821793.0
+Wind/Hail,Allied Lines,493,28856016.71,58531.47,6756288.0
+Structural Damage,Private Passenger Auto,449,28801812.13,64146.57,3341785.0
+Water Damage,Fire,464,28590263.81,61616.95,4996153.0
+Water Damage,Homeowners,477,28241122.27,59205.71,3487140.0
+Medical,Farmowners,421,28180213.13,66936.37,1759643.0
+Water Damage,Commercial Multi-Peril,449,28146562.99,62687.22,4205121.0
+Theft/Burglary,Medical Malpractice,466,27711398.21,59466.52,2070438.0
+Theft/Burglary,Allied Lines,451,27662571.45,61336.08,2191852.0
+Collision,Commercial Auto,467,27648118.2,59203.68,5372836.0
+Wind/Hail,General Liability,406,27113008.45,66780.81,2602570.0
+Water Damage,General Liability,445,26527132.48,59611.53,2444839.0
+Fire,Commercial Auto,435,26446159.33,60795.77,4791597.0
+Medical,Commercial Multi-Peril,424,26297616.7,62022.68,2790332.0
+Vandalism,Commercial Auto,477,26231208.38,54992.05,4447152.0
+Wind/Hail,Farmowners,400,25827884.39,64569.71,2503994.0
+Structural Damage,Farmowners,454,24409560.6,53765.55,2082470.0
+Structural Damage,Medical Malpractice,438,24112339.21,55051.0,2177794.0
+Natural Disaster,Fire,418,23902940.5,57184.07,1676075.0
+Liability,General Liability,464,23674642.6,51022.94,1558654.0
+Wind/Hail,Commercial Multi-Peril,449,23378743.25,52068.47,2389636.0
+Liability,Allied Lines,438,20569582.88,46962.52,3560250.0
+Medical,Fire,447,19926326.37,44577.91,2701519.0
+Natural Disaster,Commercial Multi-Peril,422,19782693.58,46878.42,2163740.0
+Liability,Farmowners,467,19614169.76,42000.36,1043742.0

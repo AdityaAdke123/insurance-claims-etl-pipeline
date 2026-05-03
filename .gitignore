@@ -1,0 +1,11 @@
+﻿# Python
+__pycache__/
+*.pyc
+
+# Large generated files — run pipeline locally to regenerate
+data/raw/policies.csv
+outputs/models/random_forest.pkl
+outputs/models/encoder.pkl
+outputs/models/test_predictions.csv
+outputs/database/insurance_dw.db
+outputs/logs/
